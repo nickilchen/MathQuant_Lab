@@ -20,6 +20,7 @@ import PcaPage from './pages/PcaPage';
 import MlPage from './pages/MlPage';
 import ChipsPage from './pages/ChipsPage';
 import PyramidPage from './pages/PyramidPage';
+import WavePage from './pages/WavePage';
 import AiSettingsPage from './pages/AiSettingsPage';
 import HeaderBar from './components/HeaderBar';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -31,6 +32,7 @@ const NAV = [
   { path: '/t', icon: '🔁', label: '做 T 分析' },
   { path: '/swing', icon: '📈', label: '波段 · 抄底' },
   { path: '/pyramid', icon: '🪜', label: '橄榄型加仓' },
+  { path: '/waves', icon: '🌊', label: '三段波浪辨识' },
   { path: '/valuation', icon: '💎', label: '价值估值评断' },
   { path: '/sentiment', icon: '🌡️', label: '情绪晴雨表' },
   { path: '/institutions', icon: '🏛️', label: '机构持仓分析' },
@@ -82,7 +84,7 @@ export default function App() {
         <div className="sidebar-foot">
           <div className="foot-title">模型覆盖</div>
           <div className="foot-tags">
-            <span>情绪六维</span><span>HMM</span><span>因子投票</span><span>GARCH</span><span>ERC</span><span>HRP</span><span>PCA</span><span>MLP</span><span>筹码分布</span><span>橄榄加仓</span>
+            <span>情绪六维</span><span>HMM</span><span>因子投票</span><span>GARCH</span><span>ERC</span><span>HRP</span><span>PCA</span><span>MLP</span><span>筹码分布</span><span>橄榄加仓</span><span>三段波浪</span>
           </div>
           <div className="foot-title" style={{ marginTop: 10 }}>市场覆盖</div>
           <div className="foot-tags">
@@ -115,6 +117,7 @@ export default function App() {
               <Route path="/t" element={<TPage />} />
               <Route path="/swing" element={<SwingPage />} />
               <Route path="/pyramid" element={<PyramidPage />} />
+              <Route path="/waves" element={<WavePage />} />
               <Route path="/valuation" element={<ValuationPage />} />
               <Route path="/sentiment" element={<SentimentPage />} />
               <Route path="/monitor" element={<MonitorPage />} />

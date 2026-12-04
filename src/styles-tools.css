@@ -1833,3 +1833,32 @@
   color: var(--text-3);
   line-height: 1.7;
 }
+
+/* ============ 三段波浪 · 图形释义 ============ */
+.wave-sketch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+.wave-sketch-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  background: var(--panel-2);
+}
+.wave-sketch-title {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.wave-sketch-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.wave-sketch-note {
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: var(--text-2);
+  margin: 8px 0 0;
+}
